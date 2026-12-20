@@ -1,0 +1,7 @@
+Results/
+Plots/
+__PICKLES/
+__pycache__/
+*.pyc
+.venv/
+CPU_GPOD_*.txt
